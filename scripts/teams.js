@@ -36,3 +36,29 @@ const teamMembers = [
     img: "img/female3.png"
   }
 ];
+
+
+const cardMembri = document.querySelector('.members-card');
+
+function innerMembers(array) {
+  let stringTemp = '';
+
+  for (let i = 0; i < array.length; i++) {
+    stringTemp += ` <div class="member-box col-sm-6 col-md-4 p-2 d-flex flex-column">
+                      <div class="img-wrapper align-self-center mb-3">
+                          <img class="img-fluid img-member" src="${array[i].img}" alt="person${i}">
+                      </div>
+                      <div class="info-wrapper">
+                          <h3 class="name">${array[i].name}</h3>
+                          <p class="role text-body-tertiary ">${array[i].role}</p>
+                          <a href="#" class="email">${array[i].email}</a>
+                      </div>
+                    </div>
+    `;
+  }
+
+  cardMembri.innerHTML = stringTemp;
+}
+
+innerMembers(teamMembers);
+

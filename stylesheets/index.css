@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    background-color: rgb(54, 155, 251);
+}
+
+:root {
+    --my-gap: 20px;
+}
+
+#title {
+    border-bottom: 2px solid rgb(103, 103, 173);
+}
+
+.members-card {
+    gap: var(--my-gap);
+}
+
+.member-box {
+    background-color: rgba(216, 255, 242, 0.277);
+    border-radius: 15px;
+    box-shadow: 2px 2px 2px 2px;
+}
+
+.img-member {
+    border-radius: 15px;
+    border: 2px solid rgb(96, 151, 223);
+}
+
+.info-wrapper {
+    padding: 0 10px;
+    border: 2px solid rgba(255, 255, 255, 0.355);
+    border-radius: 5px;
+}
+
+.name {
+    text-shadow: 3px 1px 6px;
+    color: rgb(47 47 47);
+    margin-bottom: 0;
+}
+
+.role {
+    margin-bottom: 5px;
+}
+
+.email {
+    text-decoration: none;
+    color: #150133;
+}
+
+@media screen and (min-width: 576px) {
+    .member-box {
+        width: calc((100% / 2) - (var(--my-gap) / 2));
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .member-box {
+    width: calc((100% / 3) - (var(--my-gap) * 2 / 3));
+}
+}
